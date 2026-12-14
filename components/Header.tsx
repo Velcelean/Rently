@@ -89,7 +89,7 @@ export default function Header() {
       if (error) throw error;
       
       setUser(null);
-      setIsMobileMenuOpen(false); // Închidem meniul pe mobil dacă e deschis
+      setIsMobileMenuOpen(false);
       router.push("/"); 
       router.refresh(); 
     } catch (error: any) {
@@ -100,8 +100,15 @@ export default function Header() {
   return (
     <header className="px-4 md:px-6 lg:px-12 h-20 flex items-center justify-between border-b border-slate-100 bg-white z-50 sticky top-0 relative">
       
-      <Link href="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity z-50">
-        <img src="/logo.png" alt="Rently Logo" className="h-14 md:h-16 lg:h-[4.5rem] w-auto object-contain transform origin-left" />
+      <Link href="/" className="flex items-center gap-2.5 hover:opacity-80 transition-opacity z-50">
+        {/* Container care ascunde textul de sub căsuță */}
+        <div className="h-10 w-10 md:h-11 md:w-11 overflow-hidden flex items-start justify-center shrink-0">
+          <img 
+            src="/logo.png" 
+            alt="Rently Logo" 
+            className="w-full h-14 md:h-16 object-cover object-top" 
+          />
+        </div>
         <span className="text-xl md:text-2xl font-black text-blue-600 tracking-tight">Rently</span>
       </Link>
 
@@ -148,7 +155,6 @@ export default function Header() {
       {/* 2. BUTONUL HAMBURGER PENTRU MOBIL */}
       {/* ========================================== */}
       <div className="flex md:hidden items-center z-50">
-        {/* Bulinuța de notificări roșie peste butonul de meniu pe mobil */}
         {user && unreadCount > 0 && !isMobileMenuOpen && (
           <span className="absolute top-4 right-4 bg-rose-500 text-white text-[10px] font-black w-5 h-5 flex items-center justify-center rounded-full border-2 border-white shadow-sm animate-pulse pointer-events-none">
             {unreadCount}
