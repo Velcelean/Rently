@@ -101,8 +101,8 @@ export default function Header() {
     <header className="px-4 md:px-6 lg:px-12 h-20 flex items-center justify-between border-b border-slate-100 bg-white z-50 sticky top-0 relative">
       
       <Link href="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity z-50">
-        {/* Container aliniat la nivel cu textul */}
-        <div className="h-8 w-9 md:h-9 md:w-10 overflow-hidden flex items-start justify-center shrink-0 translate-y-[2px]">
+        {/* Container ridicat la nivel cu textul Rently */}
+        <div className="h-8 w-9 md:h-9 md:w-10 overflow-hidden flex items-start justify-center shrink-0 -translate-y-[3px]">
           <img 
             src="/logo.png" 
             alt="Rently Logo" 
