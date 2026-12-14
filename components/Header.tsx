@@ -100,16 +100,16 @@ export default function Header() {
   return (
     <header className="px-4 md:px-6 lg:px-12 h-20 flex items-center justify-between border-b border-slate-100 bg-white z-50 sticky top-0 relative">
       
-      <Link href="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity z-50">
-        {/* Căsuța are acum exact aceeași înălțime cu literele (h-6 = 24px) */}
-        <div className="h-[22px] w-[26px] md:h-[25px] md:w-[30px] overflow-hidden flex items-start justify-center shrink-0 -translate-y-[2px]">
+      <Link href="/" className="flex items-center gap-2.5 hover:opacity-80 transition-opacity z-50">
+        {/* Căsuța la dimensiunea inițială, decupată strâns și aliniată pe același rând cu textul */}
+        <div className="w-9 h-8 md:w-10 md:h-9 overflow-hidden shrink-0 -translate-y-[2px]">
           <img 
             src="/logo.png" 
             alt="Rently Logo" 
-            className="w-full h-[38px] md:h-[44px] object-cover object-top" 
+            className="w-full h-[58px] md:h-[66px] max-w-none object-cover object-top -mt-[3px] md:-mt-[4px]" 
           />
         </div>
-        <span className="text-xl md:text-2xl font-black text-blue-600 tracking-tight leading-none">Rently</span>
+        <span className="text-2xl md:text-[28px] font-black text-blue-600 tracking-tight leading-none">Rently</span>
       </Link>
 
       {/* ========================================== */}
